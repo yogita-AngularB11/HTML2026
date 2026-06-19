@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        header {
+            color: white;
+            background-color: red;
+            text-align: center;
+            padding: 5px;
+            font-size: 30px;
+            font-weight: bold;
+        }
+
+        section {
+            height: 450px;
+            display: grid;
+            grid-template-columns: 3fr 9fr;
+            margin-top: 25px;
+        }
+
+        iframe {
+            width: 100%;
+            height: 450px;
+            border: none;
+
+        }
+
+        ul {
+            list-style: none;
+            margin-left: -40px;
+        }
+
+        li{
+            background-color: red;
+            color: white;
+            font-size: 24px;
+            text-align: center;
+            margin-bottom: 10px;
+            width: 200px; 
+            padding: 10px;
+        }
+        a{
+            color: white;
+            text-decoration: none;
+        }
+        li:hover{
+            background-color: goldenrod;
+            color: black;
+        }
+
+        footer {
+            background-color: red;
+            color: white;
+            text-align: center;
+            font-size: 20px;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <div><span class="bi bi-cart"></span> Shopping</div>
+    </header>
+    <section>
+        <nav>
+            <ul>
+                <li><a href="./home.html">Home</a></li>
+                <li><a href="./electronics.html" target="bodyframe">Electronics</a></li>
+                <li><a href="./footwear.html" target="bodyframe">Footwear</a></li>
+            </ul>
+        </nav>
+        <main>
+            <iframe name="bodyframe" src="home.html"></iframe>
+        </main>
+    </section>
+    <footer>
+        <div> &copy copyright 2026</div>
+    </footer>
+</body>
+
+</html>
