@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="../node_modules/bootstrap/dist/css/bootstrap.css">
+    <link rel="stylesheet" href="../node_modules/bootstrap-icons/font/bootstrap-icons.css">
+    <style>
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 500px;
+        }
+
+        form {
+            border: 2px solid black;
+            border-radius: 10px;
+            padding: 20px;
+        }
+    </style>
+</head>
+
+<body>
+    <div>
+        <form>
+            <h1>Register User</h1>
+            <div class="mb-3">
+                <label for="username">User Name</label>
+                <div>
+                    <input type="text" name="username" id="">
+                </div>
+            </div>
+
+            <div>
+                <label for="password">Password</label>
+                <div>
+                    <input type="password" name="password" id="">
+                </div>
+            </div>
+            <div>
+                <label for="citydrp">City</label>
+                <div>
+                    <select name="city" id="citydrp">
+                        <option value="">Select a city</option>
+                        <option value="Mumbai">Mumbai</option>
+                        <option value="Nashik">Nashik</option>
+                        <option value="Satara">Satara</option>
+                        <option value="Sangli">Sangli</option>
+                        <option value="Solapur">Solapur</option>
+                        <option value="Pune">Pune </option>
+                        <option value="Kolhapur">Kolhapur</option>
+                    </select>
+                </div>
+            </div>
+            <div>
+
+                <label for="subscribe">Subscribe</label>
+                <div>
+                    <input type="checkbox" name="subscribe" id="subscribe">
+                </div>
+            </div>
+            <div>
+                <button>Register</button>
+            </div>
+            </form>
+</body>
+
+</html>
